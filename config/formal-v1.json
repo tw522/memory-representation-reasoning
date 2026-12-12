@@ -1,0 +1,115 @@
+{
+  "batch": "formal-v1",
+  "run_id": "locomo-v1",
+  "recovered": true,
+  "approval_digest": "4faaac0dace87bd42d38ab1b9c6e506276ba56c43a083ab38c28621bf18d134d",
+  "dataset_sha256": "c516e0af2904ee0e1fb8ab94b4f445a5c43313a494ff34345bc1d4d2553ada15",
+  "model": "qwen2.5:7b",
+  "options": {
+    "temperature": 0,
+    "num_ctx": 4096
+  },
+  "budget": 256,
+  "reserve": 128,
+  "budget_basis": "Serialized entry capacity, maximum standalone size 193 tokens. No QA performance criterion.",
+  "representations": [
+    "atomic",
+    "event",
+    "summary"
+  ],
+  "conversations": [
+    "conv-26",
+    "conv-30",
+    "conv-41",
+    "conv-42",
+    "conv-43",
+    "conv-44",
+    "conv-47",
+    "conv-48",
+    "conv-49",
+    "conv-50"
+  ],
+  "categories": {
+    "1": "Multi-hop",
+    "2": "Temporal",
+    "4": "Factual"
+  },
+  "exclusions": {
+    "calibration": [
+      [
+        "conv-26",
+        0
+      ],
+      [
+        "conv-26",
+        1
+      ],
+      [
+        "conv-26",
+        3
+      ],
+      [
+        "conv-26",
+        4
+      ],
+      [
+        "conv-26",
+        5
+      ],
+      [
+        "conv-26",
+        6
+      ],
+      [
+        "conv-26",
+        7
+      ],
+      [
+        "conv-26",
+        8
+      ],
+      [
+        "conv-26",
+        11
+      ],
+      [
+        "conv-26",
+        13
+      ],
+      [
+        "conv-26",
+        82
+      ],
+      [
+        "conv-26",
+        83
+      ],
+      [
+        "conv-26",
+        84
+      ],
+      [
+        "conv-26",
+        85
+      ],
+      [
+        "conv-26",
+        86
+      ]
+    ],
+    "smoke": [
+      [
+        "conv-30",
+        0
+      ]
+    ]
+  },
+  "selection_sha256": "39ca4885a19d672809b7de4f70b550b050d173ac68fab1a8792825c194af855d",
+  "questions": 1428,
+  "responses": 4284,
+  "by_category": {
+    "Factual": 836,
+    "Temporal": 315,
+    "Multi-hop": 277
+  }
+}

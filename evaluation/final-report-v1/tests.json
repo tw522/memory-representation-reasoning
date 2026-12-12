@@ -1,0 +1,18 @@
+{
+  "source": "a20d489235033f3860fe316d34fe9bb0a94ee41bb7774bf0d1ec4592d7168175",
+  "secondary": true,
+  "tests": [
+    {
+      "scope": "full",
+      "G": 10,
+      "questions": 1428,
+      "interaction_max_p": 0.07421875
+    },
+    {
+      "scope": "sensitivity",
+      "G": 5,
+      "questions": 755,
+      "interaction_max_p": 0.5
+    }
+  ]
+}

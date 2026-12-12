@@ -1,0 +1,4 @@
+# Observed direct dependencies for the frozen formal run, Python 3.12.4
+ollama==0.6.3
+transformers==5.22.2
+tokenizers==0.23.3
